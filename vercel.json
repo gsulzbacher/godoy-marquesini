@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "astro",
+  "outputDirectory": "dist",
+  "buildCommand": "astro build && rm -rf dist/proposta.html dist/proposta-assets dist/screens"
+}
