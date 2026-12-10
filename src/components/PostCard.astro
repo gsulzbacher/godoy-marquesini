@@ -8,7 +8,7 @@ const dataFmt = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short
   <a class="post-link" href={u(`/blog/${id}`)}>
     <div class="thumb">
       {data.capa
-        ? <img src={data.capa} alt="" width="800" height="450" loading="lazy" decoding="async" />
+        ? <img src={u(data.capa)} alt={data.capaAlt ?? `${data.categoria}: ${data.titulo}`} width="1200" height="630" loading="lazy" decoding="async" />
         : <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>}
     </div>
     <div class="body">

@@ -6,6 +6,8 @@ data: 2026-09-04
 leitura: 8
 seoTitle: "Demitida grávida: tenho direito à estabilidade? | Godoy Marquesini"
 seoDescription: "A gestante tem estabilidade da confirmação da gravidez até 5 meses após o parto. Entenda o que fazer se a empresa demitir nesse período."
+capa: "/capas/estabilidade-da-gestante.jpg"
+capaAlt: "Capa com o texto “Demitida grávida”, artigo da área trabalhista do blog da Godoy Marquesini Advocacia"
 ---
 
 Sim, na maioria dos casos. A trabalhadora grávida tem estabilidade no emprego desde a confirmação da gravidez até cinco meses depois do parto. É uma proteção prevista na Constituição, e ela não depende de a empresa saber que você estava grávida.
