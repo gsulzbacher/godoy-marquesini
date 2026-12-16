@@ -3,7 +3,7 @@ titulo: "Fui demitida grávida. Tenho direito à estabilidade?"
 resumo: "O que a lei garante à gestante, por quanto tempo vale a proteção e o que fazer se a empresa demitir mesmo assim."
 categoria: "Trabalhista"
 data: 2026-09-04
-leitura: 8
+leitura: 5
 seoTitle: "Demitida grávida: tenho direito à estabilidade? | Godoy Marquesini"
 seoDescription: "A gestante tem estabilidade da confirmação da gravidez até 5 meses após o parto. Entenda o que fazer se a empresa demitir nesse período."
 capa: "/capas/estabilidade-da-gestante.jpg"
@@ -30,11 +30,11 @@ Na prática, a indenização é o desfecho mais comum, principalmente quando os 
 
 ## Vale para contrato de experiência e temporário?
 
-Vale. O entendimento consolidado nos tribunais é que a estabilidade alcança também o contrato de experiência e o contrato por prazo determinado. A modalidade de contratação não afasta a proteção.
+Vale. O entendimento consolidado nos tribunais é que a estabilidade alcança também o contrato de experiência e o contrato por prazo determinado. A modalidade de contratação não afasta a proteção. Uma proteção parecida existe para quem sofre [acidente de trabalho](/blog/estabilidade-acidente-de-trabalho/).
 
 ## O prazo para agir
 
-O prazo para entrar com a ação trabalhista é de dois anos contados do fim do contrato, e dentro dele é possível cobrar os últimos cinco anos de direitos. Ainda assim, quanto antes você procurar orientação, mais fácil é reunir provas e discutir a reintegração enquanto ela ainda faz sentido.
+O prazo para entrar com a ação trabalhista é de dois anos contados do fim do contrato, e dentro dele é possível cobrar os últimos cinco anos de direitos. Ainda assim, quanto antes você procurar orientação, mais fácil é reunir provas e discutir a reintegração enquanto ela ainda faz sentido. Se você está grávida e pensa em sair por causa de uma falta da empresa, leia antes sobre a [rescisão indireta](/blog/rescisao-indireta/), que permite sair sem abrir mão dos direitos. Veja também como o escritório atua na [área trabalhista](/areas/trabalhista/).
 
 ## O que reunir antes da conversa
 
@@ -42,3 +42,31 @@ O prazo para entrar com a ação trabalhista é de dois anos contados do fim do 
 - Comunicado de dispensa e termo de rescisão
 - Exame que comprove a data da gravidez
 - Conversas com a empresa sobre o desligamento
+
+## Perguntas frequentes
+
+### A empresa precisa saber da gravidez para a estabilidade valer?
+
+Não. O que importa é que a gravidez já existia na data da dispensa, não se o empregador foi avisado.
+
+### Descobri a gravidez depois da demissão. Tenho direito?
+
+Tem, se a concepção aconteceu antes do fim do contrato. A proteção vale do mesmo jeito, mesmo que você só tenha descoberto depois.
+
+### Até quando vai a estabilidade da gestante?
+
+Da confirmação da gravidez até cinco meses depois do parto.
+
+### A estabilidade vale no contrato de experiência?
+
+Vale. O entendimento consolidado é que ela alcança também o contrato de experiência e o contrato por prazo determinado.
+
+### Qual o prazo para entrar com a ação?
+
+Dois anos contados do fim do contrato, cobrando os últimos cinco anos de direitos.
+
+Se você conhece alguém que foi demitida grávida e não sabe dos seus direitos, compartilhe este texto com essa pessoa.
+
+---
+
+*Fundamentação: [CF](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), ADCT, art. 10, II, "b" (estabilidade da gestante) e art. 7º, XXIX (prazo prescricional); [Súmula 244 do TST](https://www.tst.jus.br/sumulas) (desconhecimento da gravidez, reintegração ou indenização e contrato por prazo determinado).*

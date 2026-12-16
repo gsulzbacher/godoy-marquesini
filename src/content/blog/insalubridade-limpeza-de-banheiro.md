@@ -3,7 +3,7 @@ titulo: "Limpo banheiro e lido com produto químico. Tenho direito a insalubrida
 resumo: "Quem limpa banheiro de uso coletivo e de grande circulação tem direito ao adicional de insalubridade em grau máximo. Entenda quando a regra vale, o papel dos produtos químicos e como cobrar."
 categoria: "Trabalhista"
 data: 2026-12-16
-leitura: 5
+leitura: 6
 seoTitle: "Insalubridade na limpeza de banheiro: quem tem direito"
 seoDescription: "Limpar banheiro de uso coletivo e grande circulação dá direito à insalubridade em grau máximo. Veja quando vale, o papel dos produtos químicos e como cobrar."
 rascunho: false
@@ -48,7 +48,7 @@ Alguns produtos usados na limpeza, como os que têm substâncias cáusticas em a
 Aqui entram os equipamentos de proteção, como luvas, botas e máscara. A regra é esta:
 
 - Se o equipamento elimina de fato o risco, o adicional deixa de ser devido.
-- Mas não basta a empresa entregar o equipamento. Ela precisa fornecer o adequado, trocar quando gasta, treinar e fiscalizar o uso. Luva furada ou entregue uma vez por ano não protege, e não afasta o adicional.
+- Mas não basta a empresa entregar o equipamento. Ela precisa fornecer o adequado, trocar quando gasta, treinar e fiscalizar o uso. Luva furada ou entregue uma vez por ano não protege, e não afasta o adicional. Trabalhar exposto a risco sério sem a proteção necessária também é uma das faltas graves que podem justificar a [rescisão indireta](/blog/rescisao-indireta/).
 
 ## Como cobrar o adicional de insalubridade
 
@@ -67,6 +67,28 @@ O prazo é de até dois anos depois do fim do contrato, e é possível cobrar os
 
 Se a sua dúvida envolve outra situação do contrato de trabalho, veja como o escritório atua na [área trabalhista](/areas/trabalhista/). E se você sofreu um acidente ou adoeceu por causa do trabalho, leia sobre a [estabilidade por acidente de trabalho](/blog/estabilidade-acidente-de-trabalho/).
 
+## Perguntas frequentes
+
+### Limpeza de banheiro dá insalubridade em grau máximo?
+
+Dá, quando o banheiro é de uso público ou coletivo e de grande circulação, segundo o entendimento do Tribunal Superior do Trabalho. A limpeza desses banheiros e a coleta do lixo deles se equiparam ao contato com lixo urbano.
+
+### Quem limpa banheiro de escritório tem direito a insalubridade?
+
+Em regra, não em grau máximo. A limpeza de banheiros de residências e escritórios, com uso restrito a poucas pessoas, não se equipara ao lixo urbano.
+
+### Quantas pessoas contam como grande circulação?
+
+Não existe um número fixo na lei. Cada caso é analisado pelo conjunto: quantas pessoas usam o banheiro, se o uso é aberto ao público, quantos banheiros você limpa e com que frequência.
+
+### O equipamento de proteção tira o direito ao adicional?
+
+Só se ele eliminar de fato o risco. Não basta a empresa entregar o equipamento: ela precisa fornecer o adequado, trocar quando gasta, treinar e fiscalizar o uso.
+
+### Posso cobrar a insalubridade ainda trabalhando na empresa?
+
+Pode. O adicional pode ser cobrado enquanto você trabalha ou depois que sair, respeitando os últimos cinco anos e o prazo de dois anos depois do fim do contrato.
+
 ## O trabalho de limpeza tem proteção na lei
 
 Quem mantém limpos os banheiros usados por muita gente faz um trabalho que expõe a saúde todos os dias, e a lei reconhece isso. Se você faz esse trabalho e o adicional não aparece no seu holerite, vale entender se o seu caso se encaixa.
@@ -75,4 +97,4 @@ Se você conhece alguém que trabalha com limpeza e nunca recebeu insalubridade,
 
 ---
 
-*Fundamentação: CLT, arts. 189 a 192 (conceito, graus e adicional de insalubridade) e art. 195 (perícia obrigatória); NR-15, Anexo 13 (agentes químicos) e Anexo 14 (agentes biológicos, lixo urbano); Súmula 448 do TST (classificação na NR-15 e limpeza de banheiros de uso público ou coletivo de grande circulação); Súmulas 80 e 289 do TST (equipamento de proteção); CF, art. 7º, XXIX (prazo prescricional).*
+*Fundamentação: [CLT](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm), arts. 189 a 192 (conceito, graus e adicional de insalubridade) e art. 195 (perícia obrigatória); [NR-15](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-15-nr-15), Anexo 13 (agentes químicos) e Anexo 14 (agentes biológicos, lixo urbano); [Súmula 448 do TST](https://www.tst.jus.br/sumulas) (classificação na NR-15 e limpeza de banheiros de uso público ou coletivo de grande circulação); [Súmulas 80 e 289 do TST](https://www.tst.jus.br/sumulas) (equipamento de proteção); [CF](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm), art. 7º, XXIX (prazo prescricional).*
