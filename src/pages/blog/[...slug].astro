@@ -32,7 +32,11 @@ const schema = [
     headline: d.titulo,
     description: d.resumo,
     url: urlArtigo,
-    mainEntityOfPage: { '@type': 'WebPage', '@id': urlArtigo },
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': urlArtigo,
+      ...(d.revisadoPor && { reviewedBy: { '@type': 'Person', name: d.revisadoPor.split(',')[0].trim(), description: d.revisadoPor } }),
+    },
     datePublished: d.data.toISOString(),
     dateModified: (d.atualizado ?? d.data).toISOString(),
     inLanguage: 'pt-BR',
@@ -61,6 +65,7 @@ const schema = [
         <p class="artigo-meta">
           Por Godoy Marquesini Advocacia · <time datetime={d.data.toISOString()}>{dataFmt}</time> · {d.leitura} min de leitura
         </p>
+        {d.revisadoPor && <p class="artigo-meta artigo-revisao">Revisado por {d.revisadoPor}</p>}
       </div>
     </section>
 

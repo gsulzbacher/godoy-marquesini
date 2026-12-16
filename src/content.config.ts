@@ -12,6 +12,8 @@ const blog = defineCollection({
     leitura: z.number().default(6),
     capa: z.string().optional(),
     capaAlt: z.string().optional(),
+    // quem revisou (nome e OAB), mostrado no cabeçalho e nos dados estruturados; o corpo segue sem nome de advogado
+    revisadoPor: z.string().optional(),
     seoTitle: z.string().optional(),
     seoDescription: z.string().optional(),
     rascunho: z.boolean().default(false),
