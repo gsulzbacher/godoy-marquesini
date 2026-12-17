@@ -283,6 +283,8 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
 .foot ul a:hover{color:var(--gold-soft)}
 .oab{border-top:1px solid var(--line-navy);padding:22px 0;font-size:.68rem;color:rgba(255,255,255,.4);line-height:1.7}
 .foot-bar{border-top:1px solid var(--line-navy);padding:20px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.72rem;color:rgba(255,255,255,.4)}
+.foot-bar .dev-by{color:var(--white);font-weight:600;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:3px;transition:text-decoration-color .2s}
+.foot-bar .dev-by:hover{text-decoration-color:var(--white)}
 
 /* whatsapp */
 .wa{position:fixed;right:calc(22px + env(safe-area-inset-right));bottom:calc(22px + env(safe-area-inset-bottom));z-index:120;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 26px rgba(0,0,0,.3);transition:transform .25s}
