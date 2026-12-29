@@ -86,7 +86,8 @@ const naoIndexar = import.meta.env.NAO_INDEXAR === 'true' || process.env.NAO_IND
     if (!menosMovimento.matches) {
       const io = new IntersectionObserver(
         (es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }),
-        { threshold: 0.12 }
+        // dispara quando o bloco começa a entrar na tela; limiar em % travava bloco mais alto que ~8 telas (o artigo longo ficava invisível no celular)
+        { threshold: 0, rootMargin: '0px 0px -10% 0px' }
       );
       alvos.forEach((el, i) => { el.style.transitionDelay = (i % 3) * 70 + 'ms'; io.observe(el); });
     } else {
