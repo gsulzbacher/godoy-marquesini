@@ -104,6 +104,16 @@ const schema = [
           <Content />
         </div>
 
+        <p class="artigo-aviso">
+          Este texto tem caráter informativo e não substitui a orientação de um advogado. Cada caso tem particularidades que só uma análise individual consegue avaliar.
+        </p>
+
+        <div class="artigo-cta rv">
+          <h2>Tem uma situação parecida?</h2>
+          <p>Conte o seu caso pelo WhatsApp. Ouvimos a sua história, orientamos quais documentos reunir e explicamos os caminhos possíveis.</p>
+          <a href={zap(zapTexto)} target="_blank" rel="noopener" class="btn">Falar no WhatsApp <span class="arw" aria-hidden="true">→</span></a>
+        </div>
+
         {revisor && (
           <aside class="revisor rv" aria-label="Quem revisou este artigo">
             <img src={revisor.avatar} alt={revisor.nome} width="120" height="120" loading="lazy" decoding="async" />
@@ -117,16 +127,6 @@ const schema = [
             </div>
           </aside>
         )}
-
-        <p class="artigo-aviso">
-          Este texto tem caráter informativo e não substitui a orientação de um advogado. Cada caso tem particularidades que só uma análise individual consegue avaliar.
-        </p>
-
-        <div class="artigo-cta rv">
-          <h2>Tem uma situação parecida?</h2>
-          <p>Conte o seu caso pelo WhatsApp. Ouvimos a sua história, orientamos quais documentos reunir e explicamos os caminhos possíveis.</p>
-          <a href={zap(zapTexto)} target="_blank" rel="noopener" class="btn">Falar no WhatsApp <span class="arw" aria-hidden="true">→</span></a>
-        </div>
       </div>
     </section>
 
