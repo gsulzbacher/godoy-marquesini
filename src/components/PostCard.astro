@@ -2,7 +2,7 @@
 import { u } from '../data/site.js';
 const { post } = Astro.props;
 const { data, id } = post;
-const dataFmt = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' }).format(data.data);
+const dataFmt = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(data.data);
 ---
 <article class="post rv">
   <a class="post-link" href={u(`/blog/${id}`)}>

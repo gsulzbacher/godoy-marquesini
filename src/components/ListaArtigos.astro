@@ -6,7 +6,7 @@ import { u } from '../data/site.js';
 // `daPagina` = os artigos desta página (renderizados no servidor).
 // `indice`   = todos os artigos, para a busca no cliente.
 const { daPagina, indice, pagina, total } = Astro.props;
-const fmt = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' });
+const fmt = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
 const baseBlog = u('/blog');
 const dados = indice.map((p) => ({
   slug: p.id,

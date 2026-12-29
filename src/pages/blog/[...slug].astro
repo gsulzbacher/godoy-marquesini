@@ -15,7 +15,7 @@ export async function getStaticPaths() {
 const { post, todos } = Astro.props;
 const { Content } = await render(post);
 const d = post.data;
-const dataFmt = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long' }).format(d.data);
+const dataFmt = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' }).format(d.data);
 const relacionados = todos
   .filter((p) => p.id !== post.id && p.data.categoria === d.categoria)
   .slice(0, 3);
