@@ -2,6 +2,7 @@
 titulo: "Levei justa causa. E agora, dá para reverter?"
 resumo: "A justa causa é a punição mais pesada do contrato de trabalho, e cabe à empresa provar que ela foi justa. Entenda quando dá para reverter, o que você recebe e o que fazer agora."
 categoria: "Trabalhista"
+tema: "justa causa"
 data: 2026-12-16
 leitura: 8
 seoTitle: "Levei justa causa: dá para reverter? O que fazer agora"

@@ -2,6 +2,7 @@
 titulo: "Faço muita hora extra e não recebo. O que fazer?"
 resumo: "Todo trabalho além da jornada combinada precisa ser pago com adicional ou compensado de forma válida. Entenda seus direitos, como provar as horas e até quando dá para cobrar."
 categoria: "Trabalhista"
+tema: "hora extra não paga"
 data: 2026-12-29
 leitura: 10
 seoTitle: "Hora extra não paga: o que fazer e como provar"

@@ -1,6 +1,7 @@
 ---
 import { menu, site, zap, u } from '../data/site.js';
 const { pathname } = Astro.url;
+const { zapTexto } = Astro.props;
 const ativo = (href) => pathname === href || (href !== '/' && pathname.startsWith(href));
 ---
 <header id="hd">
@@ -13,7 +14,7 @@ const ativo = (href) => pathname === href || (href !== '/' && pathname.startsWit
         <a href={m.href} aria-current={ativo(m.href) ? 'page' : undefined}>{m.label}</a>
       ))}
     </nav>
-    <a href={zap()} target="_blank" rel="noopener" class="btn">Falar no WhatsApp</a>
+    <a href={zap(zapTexto)} target="_blank" rel="noopener" class="btn">Falar no WhatsApp</a>
     <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">☰</button>
   </div>
 </header>
@@ -25,6 +26,6 @@ const ativo = (href) => pathname === href || (href !== '/' && pathname.startsWit
     {menu.map((m) => (
       <a href={m.href} aria-current={ativo(m.href) ? 'page' : undefined}>{m.label}</a>
     ))}
-    <a href={zap()} target="_blank" rel="noopener" class="btn">Falar no WhatsApp</a>
+    <a href={zap(zapTexto)} target="_blank" rel="noopener" class="btn">Falar no WhatsApp</a>
   </nav>
 </div>

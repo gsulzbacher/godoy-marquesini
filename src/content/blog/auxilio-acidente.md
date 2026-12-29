@@ -2,6 +2,7 @@
 titulo: "Depois do acidente, o INSS ainda paga alguma coisa?"
 resumo: "Se o acidente deixou uma sequela que reduz a sua capacidade de trabalho, você pode ter direito ao auxílio-acidente, mesmo voltando a trabalhar. Entenda quem tem direito e como pedir."
 categoria: "Previdenciário"
+tema: "auxílio-acidente"
 data: 2026-12-16
 leitura: 6
 seoTitle: "Auxílio-acidente: quem tem direito e como funciona"

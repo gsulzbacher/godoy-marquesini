@@ -2,6 +2,7 @@
 titulo: "Limpo banheiro e lido com produto químico. Tenho direito a insalubridade?"
 resumo: "Quem limpa banheiro de uso coletivo e de grande circulação tem direito ao adicional de insalubridade em grau máximo. Entenda quando a regra vale, o papel dos produtos químicos e como cobrar."
 categoria: "Trabalhista"
+tema: "insalubridade na limpeza de banheiros"
 data: 2026-12-16
 leitura: 6
 seoTitle: "Insalubridade na limpeza de banheiro: quem tem direito"

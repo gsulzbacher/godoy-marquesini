@@ -2,6 +2,7 @@
 titulo: "O INSS deu alta e a empresa não aceita de volta. E agora?"
 resumo: "Quando o INSS encerra o benefício e a empresa diz que você não pode voltar, você fica sem salário e sem benefício. Entenda o limbo previdenciário, quem paga e o que fazer."
 categoria: "Previdenciário"
+tema: "limbo previdenciário"
 data: 2026-12-16
 leitura: 6
 seoTitle: "Limbo previdenciário: o INSS deu alta e a empresa não aceita"

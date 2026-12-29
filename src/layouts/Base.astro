@@ -16,6 +16,7 @@ const {
   schema = null,
   ogType = 'website',
   ogImage = '/og-padrao.jpg',
+  zapTexto = undefined,
   ogImageAlt = 'Godoy Marquesini Advocacia · advocacia trabalhista, previdenciária e cível',
 } = Astro.props;
 
@@ -59,11 +60,11 @@ const naoIndexar = import.meta.env.NAO_INDEXAR === 'true' || process.env.NAO_IND
 </head>
 <body>
   <a class="skip" href="#main">Pular para o conteúdo</a>
-  <Header />
+  <Header zapTexto={zapTexto} />
   <main id="main">
     <slot />
   </main>
-  <Footer />
+  <Footer zapTexto={zapTexto} />
 
   <script>
     const hd = document.getElementById('hd');

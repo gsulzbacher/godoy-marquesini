@@ -2,6 +2,7 @@
 titulo: "Sofri acidente de trabalho. A empresa pode me demitir?"
 resumo: "Quem se afasta pelo INSS por acidente de trabalho tem 12 meses de estabilidade depois de voltar. Entenda quando a proteção vale, os casos sem afastamento e o que fazer se a demissão vier."
 categoria: "Trabalhista"
+tema: "estabilidade por acidente de trabalho"
 data: 2026-12-16
 leitura: 7
 seoTitle: "Estabilidade por acidente de trabalho: posso ser demitido?"

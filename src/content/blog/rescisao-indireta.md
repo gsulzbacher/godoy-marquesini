@@ -2,6 +2,7 @@
 titulo: "Quero sair do emprego e receber tudo. Isso existe?"
 resumo: "Quando a empresa comete uma falta grave, você pode encerrar o contrato e receber como se tivesse sido demitido. Entenda a rescisão indireta e o que fazer antes de sair."
 categoria: "Trabalhista"
+tema: "rescisão indireta"
 data: 2026-12-16
 leitura: 8
 seoTitle: "Rescisão indireta: como sair do emprego e receber tudo"

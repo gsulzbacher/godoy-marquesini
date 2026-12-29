@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getCollection, render } from 'astro:content';
-import { zap, u } from '../../data/site.js';
+import { zap, zapArtigo, u } from '../../data/site.js';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.rascunho);
@@ -20,6 +20,7 @@ const relacionados = todos
   .filter((p) => p.id !== post.id && p.data.categoria === d.categoria)
   .slice(0, 3);
 
+const zapTexto = zapArtigo(d);
 const capaAlt = d.capaAlt ?? `${d.categoria}: ${d.titulo}`;
 const urlArtigo = new URL(Astro.url.pathname, Astro.site).href;
 const raiz = new URL(import.meta.env.BASE_URL, Astro.site).href;
@@ -55,7 +56,7 @@ const schema = [
     ],
   },
 ];---
-<Base title={d.seoTitle ?? `${d.titulo} | Godoy Marquesini Advocacia`} description={d.seoDescription ?? d.resumo} schema={schema} ogType="article" ogImage={d.capa} ogImageAlt={capaAlt}>
+<Base title={d.seoTitle ?? `${d.titulo} | Godoy Marquesini Advocacia`} description={d.seoDescription ?? d.resumo} schema={schema} ogType="article" ogImage={d.capa} ogImageAlt={capaAlt} zapTexto={zapTexto}>
   <article>
     <section class="page-hero">
       <div class="wrap artigo-head">
@@ -87,7 +88,7 @@ const schema = [
         <div class="artigo-cta rv">
           <h2>Tem uma situação parecida?</h2>
           <p>Conte o seu caso pelo WhatsApp. Ouvimos a sua história, orientamos quais documentos reunir e explicamos os caminhos possíveis.</p>
-          <a href={zap()} target="_blank" rel="noopener" class="btn">Falar no WhatsApp <span class="arw" aria-hidden="true">→</span></a>
+          <a href={zap(zapTexto)} target="_blank" rel="noopener" class="btn">Falar no WhatsApp <span class="arw" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>

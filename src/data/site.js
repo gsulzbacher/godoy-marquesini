@@ -33,6 +33,12 @@ export const enderecoCompleto = `${site.endereco} · ${site.cidade} · CEP ${sit
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const u = (caminho = '/') => (caminho === '/' ? `${BASE}/` : `${BASE}${caminho}`);
 
+// mensagem do WhatsApp nas páginas de artigo: diz de qual artigo a pessoa veio
+export const zapArtigo = ({ tema, titulo }) =>
+  tema
+    ? `Olá! Vim pelo artigo sobre ${tema}, no site, e gostaria de conversar sobre o meu caso.`
+    : `Olá! Vim pelo artigo "${titulo}", no site, e gostaria de conversar sobre o meu caso.`;
+
 export const zap = (texto) =>
   `https://wa.me/${site.whatsapp}` + (texto ? `?text=${encodeURIComponent(texto)}` : '');
 

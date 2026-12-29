@@ -2,6 +2,7 @@
 titulo: "Fui demitida grávida. Tenho direito à estabilidade?"
 resumo: "O que a lei garante à gestante, por quanto tempo vale a proteção e o que fazer se a empresa demitir mesmo assim."
 categoria: "Trabalhista"
+tema: "estabilidade da gestante"
 data: 2026-09-04
 leitura: 5
 seoTitle: "Demitida grávida: tenho direito à estabilidade? | Godoy Marquesini"
