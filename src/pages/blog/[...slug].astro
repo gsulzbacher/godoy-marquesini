@@ -13,7 +13,9 @@ export async function getStaticPaths() {
 }
 
 const { post, todos } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+// índice "Neste artigo": os subtítulos de nível 2, que o Astro já deixa com âncora
+const indice = headings.filter((h) => h.depth === 2);
 const d = post.data;
 const dataFmt = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' }).format(d.data);
 const relacionados = todos
@@ -77,6 +79,14 @@ const schema = [
             <figure class="artigo-capa">
               <img src={u(d.capa)} alt={capaAlt} width="1200" height="630" decoding="async" />
             </figure>
+          )}
+          {indice.length > 2 && (
+            <details class="indice" open>
+              <summary>Neste artigo</summary>
+              <ol>
+                {indice.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+              </ol>
+            </details>
           )}
           <Content />
         </div>

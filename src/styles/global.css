@@ -289,6 +289,11 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
 /* whatsapp */
 .wa{position:fixed;right:calc(22px + env(safe-area-inset-right));bottom:calc(22px + env(safe-area-inset-bottom));z-index:120;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 26px rgba(0,0,0,.3);transition:transform .25s}
 .wa:hover{transform:scale(1.08)}
+/* voltar ao topo: empilhado acima do WhatsApp, aparece com a rolagem */
+.topo{position:fixed;right:calc(28px + env(safe-area-inset-right));bottom:calc(90px + env(safe-area-inset-bottom));z-index:119;width:44px;height:44px;border-radius:50%;border:0;background:var(--navy);display:grid;place-items:center;box-shadow:0 6px 18px rgba(7,1,43,.25);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s,transform .25s,visibility .25s;touch-action:manipulation}
+.topo.on{opacity:1;visibility:visible;transform:none}
+.topo:hover{background:var(--navy-deep)}
+.topo svg{width:20px;height:20px;fill:#fff}
 .wa svg{width:28px;height:28px;fill:#fff}
 
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
@@ -299,6 +304,7 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .js .rv{opacity:1;transform:none}
   .btn:hover,.pillar:hover,.member:hover,.post:hover,.wa:hover{transform:none}
+  .topo{transition:none;transform:none}
 }
 
 @media(max-width:940px){
@@ -376,7 +382,18 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
 .artigo-capa img{display:block;width:100%;height:auto;border-radius:6px}
 /* foto ilustrativa no meio do texto (markdown vira <p><img></p>): mesmo formato em todas */
 .artigo p img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin:12px 0 8px}
-.artigo h2{font-size:1.7rem;color:var(--navy);margin:44px 0 14px}
+.artigo h2{font-size:1.7rem;color:var(--navy);margin:44px 0 14px;scroll-margin-top:110px}
+/* índice "Neste artigo" no topo do texto */
+.artigo .indice{background:#f6f7f7;border:1px solid var(--line);border-radius:var(--r);padding:22px 28px;margin:0 0 36px}
+.artigo .indice summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.artigo .indice summary::-webkit-details-marker{display:none}
+.artigo .indice summary::after{content:'+';font-size:1.5rem;font-weight:400;line-height:1;color:var(--navy)}
+.artigo .indice[open] summary::after{content:'−'}
+.artigo .indice ol{list-style:none;counter-reset:indice;margin:16px 0 0}
+.artigo .indice li{counter-increment:indice;display:grid;grid-template-columns:2em 1fr;margin:0;padding:7px 0}
+.artigo .indice li::before{content:counter(indice) '.';font-weight:700;color:var(--gold);text-align:right;padding-right:.5em}
+.artigo .indice a{color:var(--navy);font-weight:600;text-decoration:none}
+.artigo .indice a:hover{text-decoration:underline;text-underline-offset:3px}
 .artigo h3{font-size:1.2rem;color:var(--navy);margin:32px 0 10px}
 .artigo p{margin-bottom:18px;color:var(--ink-soft)}
 .artigo ul,.artigo ol{margin:0 0 18px 20px;color:var(--ink-soft)}

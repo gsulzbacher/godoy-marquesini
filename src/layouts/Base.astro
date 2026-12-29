@@ -68,7 +68,18 @@ const naoIndexar = import.meta.env.NAO_INDEXAR === 'true' || process.env.NAO_IND
 
   <script>
     const hd = document.getElementById('hd');
-    addEventListener('scroll', () => hd.classList.toggle('solid', scrollY > 40), { passive: true });
+    const topo = document.getElementById('topo');
+    addEventListener('scroll', () => {
+      hd.classList.toggle('solid', scrollY > 40);
+      // botão de voltar ao topo aparece depois de uma tela e meia de rolagem
+      const ver = scrollY > innerHeight * 1.5;
+      topo.classList.toggle('on', ver);
+      topo.tabIndex = ver ? 0 : -1;
+    }, { passive: true });
+    topo.addEventListener('click', () => {
+      scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+      hd.querySelector('a')?.focus({ preventScroll: true });
+    });
 
     const menosMovimento = matchMedia('(prefers-reduced-motion: reduce)');
     const alvos = document.querySelectorAll('.rv');
