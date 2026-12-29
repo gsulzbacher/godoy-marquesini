@@ -394,7 +394,27 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
 .revisor-link{font-weight:700;color:var(--navy);text-decoration:none}
 .revisor-link:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.revisor{grid-template-columns:1fr;gap:18px;padding:26px 22px}.revisor img{width:88px;height:88px}}
-.member{scroll-margin-top:110px}
+.member,.membro{scroll-margin-top:110px}
+/* equipe: pessoa recortada sobre um quadro navy, texto ao lado, lados alternados */
+.membros{max-width:1040px;margin:0 auto}
+.membro{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;border-bottom:1px solid var(--line);padding-top:56px}
+.membro:nth-child(even){grid-template-columns:7fr 5fr}
+.membro:nth-child(even) .membro-foto{order:2}
+.membro-foto{position:relative;aspect-ratio:4/5;align-self:end}
+.membro-foto::before{content:'';position:absolute;left:0;right:0;bottom:0;top:var(--quadro,15%);border-radius:18px 18px 0 0;background:linear-gradient(160deg,var(--navy-2),var(--navy-deep))}
+.membro-foto img{position:absolute;left:0;bottom:0;width:100%;height:auto;z-index:1}
+.membro-texto{padding:24px 0 56px}
+.membro-texto h2{font-size:1.9rem;color:var(--navy);margin-bottom:6px;line-height:1.2}
+.membro-oab{font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--gold);margin-bottom:16px}
+.membro-papel{font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:14px}
+.membro-texto p:not(.membro-oab):not(.membro-papel){font-size:.92rem;line-height:1.75;color:var(--ink-soft);margin-bottom:12px}
+@media(max-width:820px){
+  .membro,.membro:nth-child(even){grid-template-columns:1fr;gap:8px;padding-top:40px}
+  .membro:nth-child(even) .membro-foto{order:0}
+  .membro-foto{width:min(100%,340px);margin:0 auto}
+  .membro-texto{padding:20px 0 44px}
+  .membro-texto h2{font-size:1.6rem}
+}
 .artigo{max-width:68ch;margin:0 auto;color:var(--ink)}
 .artigo-capa{margin:0 0 36px}
 .artigo-capa img{display:block;width:100%;height:auto;border-radius:6px}

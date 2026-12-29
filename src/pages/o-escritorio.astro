@@ -64,7 +64,7 @@ const viviane = equipe[0];
           <span class="kicker">Sócia fundadora</span>
           <h2>{viviane.nome}</h2>
           <p class="lead">{viviane.oab}</p>
-          <p>{viviane.bio}</p>
+          {[].concat(viviane.bio).map((t) => <p>{t}</p>)}
           <p class="small-note">{viviane.oabSuplementar}.</p>
           <a class="btn btn-ghost" href={u('/equipe')}>Conhecer a equipe</a>
         </div>

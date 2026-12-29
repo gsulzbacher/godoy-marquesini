@@ -13,16 +13,17 @@ import { equipe } from '../data/equipe.js';
 
   <section>
     <div class="wrap">
-      <div class="team">
-        {equipe.map((p) => (
-          <article class="member rv" id={p.ancora}>
-            <div class="av">
-              <img src={p.foto} alt={p.nome} width="900" height="1134" loading="lazy" decoding="async" style={`object-position:${p.pos}`} />
+      <div class="membros">
+        {equipe.map((p, i) => (
+          <article class="membro rv" id={p.ancora}>
+            <div class="membro-foto" style={p.quadro ? `--quadro:${p.quadro}` : undefined}>
+              <img src={p.recorte ?? p.foto} alt={p.nome} width="720" height="900" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
             </div>
-            <div class="body">
+            <div class="membro-texto">
               <h2>{p.curto}</h2>
-              <p class="role">{p.papel} · {p.oab}</p>
-              <p>{p.bio}</p>
+              <p class="membro-oab">{p.oabs ?? p.oab}</p>
+              <p class="membro-papel">{p.papel} · {p.area}</p>
+              {[].concat(p.bio).map((t) => <p>{t}</p>)}
             </div>
           </article>
         ))}
