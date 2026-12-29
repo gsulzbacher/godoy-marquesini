@@ -1,5 +1,5 @@
 ---
-import { zap, u } from '../data/site.js';
+import { zap, zapPagina, u } from '../data/site.js';
 const {
   titulo = 'Vamos conversar sobre o seu caso',
   texto = 'Conte a sua situação pelo WhatsApp ou pelo formulário. Retornamos com a orientação e os próximos passos.',
@@ -12,7 +12,7 @@ const {
       <h2>{titulo}</h2>
       <p class="lead">{texto}</p>
       <div class="hero-cta">
-        <a href={zap()} target="_blank" rel="noopener" class="btn">{rotulo} <span class="arw" aria-hidden="true">→</span></a>
+        <a href={zap(zapPagina(Astro.url.pathname))} target="_blank" rel="noopener" class="btn">{rotulo} <span class="arw" aria-hidden="true">→</span></a>
         <a href={u("/contato")} class="btn btn-ghost">Ir para o contato</a>
       </div>
     </div>

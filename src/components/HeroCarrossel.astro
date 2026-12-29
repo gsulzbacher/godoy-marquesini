@@ -1,6 +1,6 @@
 ---
 import { banners } from '../data/banner.js';
-import { zap, u } from '../data/site.js';
+import { zap, zapPagina, u } from '../data/site.js';
 import FoldDivider from './FoldDivider.astro';
 ---
 <section class="hero hero-carrossel com-dobra" style="--fold-fill:var(--paper-2)" data-carrossel-hero>
@@ -30,7 +30,7 @@ import FoldDivider from './FoldDivider.astro';
         ))}
       </div>
       <div class="hero-cta">
-        <a href={zap()} target="_blank" rel="noopener" class="btn">Quero analisar meu caso <span class="arw" aria-hidden="true">→</span></a>
+        <a href={zap(zapPagina(Astro.url.pathname))} target="_blank" rel="noopener" class="btn">Quero analisar meu caso <span class="arw" aria-hidden="true">→</span></a>
         <a href={u('/areas')} class="btn btn-ghost">Conhecer as áreas</a>
       </div>
     </div>

@@ -1,7 +1,7 @@
 ---
-import { menu, site, zap, u } from '../data/site.js';
+import { menu, site, zap, zapPagina, u } from '../data/site.js';
 const ano = new Date().getFullYear();
-const { zapTexto } = Astro.props;
+const zapTexto = Astro.props.zapTexto ?? zapPagina(Astro.url.pathname);
 ---
 <footer>
   <div class="wrap">

@@ -1,3 +1,4 @@
+import { areas } from './areas.js';
 export const site = {
   nome: 'Godoy Marquesini Advocacia',
   whatsapp: '5514997789631',
@@ -32,6 +33,25 @@ export const enderecoCompleto = `${site.endereco} · ${site.cidade} · CEP ${sit
 // /godoy-marquesini/ no GitHub Pages). Sem isso os links quebram no Pages.
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const u = (caminho = '/') => (caminho === '/' ? `${BASE}/` : `${BASE}${caminho}`);
+
+// mensagem pronta do WhatsApp nas outras páginas: diz por qual página a pessoa veio
+const fimZap = ', no site, e gostaria de conversar sobre o meu caso.';
+export const zapPagina = (pathname = '/') => {
+  const p = pathname.slice(BASE.length).replace(/\/$/, '') || '/';
+  if (p.startsWith('/areas/')) {
+    const area = areas.find((a) => a.slug === p.slice(7));
+    if (area) return `Olá! Vim pela página de ${area.nome}${fimZap}`;
+  }
+  const paginas = {
+    '/areas': 'Olá! Vim pela página de áreas de atuação',
+    '/o-escritorio': 'Olá! Vim pela página do escritório',
+    '/equipe': 'Olá! Vim pela página da equipe',
+    '/contato': 'Olá! Vim pela página de contato',
+    '/blog': 'Olá! Vim pela página de artigos',
+  };
+  const chave = p.startsWith('/blog/pagina') ? '/blog' : p;
+  return paginas[chave] ? paginas[chave] + fimZap : 'Olá! Vim pelo site da Godoy Marquesini e gostaria de conversar sobre o meu caso.';
+};
 
 // mensagem do WhatsApp nas páginas de artigo: diz de qual artigo a pessoa veio
 export const zapArtigo = ({ tema, titulo }) =>

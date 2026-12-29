@@ -1,7 +1,7 @@
 ---
-import { menu, site, zap, u } from '../data/site.js';
+import { menu, site, zap, zapPagina, u } from '../data/site.js';
 const { pathname } = Astro.url;
-const { zapTexto } = Astro.props;
+const zapTexto = Astro.props.zapTexto ?? zapPagina(pathname);
 const ativo = (href) => pathname === href || (href !== '/' && pathname.startsWith(href));
 ---
 <header id="hd">
