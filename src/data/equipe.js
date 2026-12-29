@@ -10,6 +10,15 @@ export const equipe = [
     area: 'Direito do Trabalho',
     foto: u('/fotos/equipe/viviane.jpg'),
     pos: '50% 28%',
+    // usados na assinatura dos artigos (topo e cartão "Revisado por" no fim)
+    ancora: 'viviane',
+    chamada: 'Dra. Viviane',
+    avatar: u('/fotos/equipe/viviane-avatar.jpg'),
+    oabs: 'OAB/SP 155.874 · OAB/MG 252.809 · OAB/RJ 260.923 · OAB/GO 79.440-A',
+    resumo: [
+      'Fundou a Godoy Marquesini Advocacia em 2016, depois de 18 anos de advocacia no Direito do Trabalho, e atua na direção jurídica e estratégica do escritório.',
+      'Pós-graduada e com MBA em Direito do Trabalho, foi conciliadora e mediadora do Tribunal de Justiça de São Paulo e é coautora do livro Inteligência Artificial e Plataformas Digitais nas Relações de Trabalho.',
+    ],
     bio: 'Advogada graduada em Direito pela Instituição Toledo de Ensino de Bauru, com especialidade em Direito Constitucional pela mesma Instituição, pós-graduada em Direito do Trabalho e MBA em Direito do Trabalho pela Faculdade Legale, pós-graduada em Direito Empresarial e Direito Privado junto à Faculdade Legale e Direito do Trabalho pela FGV. Foi Conciliadora e Mediadora do Tribunal de Justiça do Estado de São Paulo nos anos de 2012/2015, Presidente da Comissão de Empreendedorismo Jurídico da OAB Bauru nas gestões 2019/2021 e 2022/2024, Coordenadora da 12ª Região da Comissão de Empreendedorismo Legal da OAB São Paulo na gestão 2022/2024, Membro-Convidada do Grupo de Estudos em Direito do Trabalho da USP/Ribeirão Preto. Iniciou seus trabalhos na Advocacia Zanlochi, foi sócia da Colacino & Morais Sociedade de Advogados, é Mentora de Advogados Recém Formados na Easy Mentoria Jurídica, Co-autora do livro Inteligência Artificial e Plataformas Digitais nas Relações de Trabalho, com o artigo sobre Segurança do Trabalho nas Plataformas Digitais e em 2016 fundou a Godoy Marquesini Advocacia, onde atua na direção jurídica e estratégica, com especial dedicação ao Direito do Trabalho.',
     // Narrativa da própria cliente, do documento institucional. Mantida perto
     // das palavras dela: é a história dela sendo contada.

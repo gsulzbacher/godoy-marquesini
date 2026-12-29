@@ -376,7 +376,25 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
 /* artigo */
 .artigo-head{max-width:760px}
 .artigo-meta{font-size:.78rem;letter-spacing:.05em;color:rgba(255,255,255,.55);margin-top:22px}
-.artigo-revisao{margin-top:6px}
+/* assinatura no topo do artigo: foto, quem revisou, data e leitura */
+.artigo-autor{display:flex;align-items:center;gap:14px;margin-top:28px}
+.artigo-autor img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid rgba(255,255,255,.22);flex:none}
+.artigo-autor-nome{font-size:.95rem;font-weight:700;color:#fff;margin:0;line-height:1.35}
+.artigo-autor-nome a{color:#fff;text-decoration:none}
+.artigo-autor-nome a:hover{text-decoration:underline;text-underline-offset:3px}
+.artigo-autor .artigo-meta{margin-top:4px;font-size:.84rem;letter-spacing:.02em;color:rgba(255,255,255,.62)}
+/* cartão "Revisado por" no fim do artigo */
+.revisor{max-width:68ch;margin:48px auto 0;display:grid;grid-template-columns:120px 1fr;gap:30px;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:32px;box-shadow:0 10px 30px rgba(7,1,43,.06)}
+.revisor img{width:120px;height:120px;border-radius:50%;object-fit:cover}
+.revisor p{font-size:.95rem;color:var(--ink-soft);margin-bottom:12px}
+.revisor .revisor-rotulo{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.revisor .revisor-nome{font-size:1.15rem;color:var(--ink);margin-bottom:6px}
+.revisor .revisor-cargo{font-weight:700;color:var(--navy);margin-bottom:4px}
+.revisor .revisor-oab{font-size:.84rem;font-weight:600;color:var(--navy);margin-bottom:16px}
+.revisor-link{font-weight:700;color:var(--navy);text-decoration:none}
+.revisor-link:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.revisor{grid-template-columns:1fr;gap:18px;padding:26px 22px}.revisor img{width:88px;height:88px}}
+.member{scroll-margin-top:110px}
 .artigo{max-width:68ch;margin:0 auto;color:var(--ink)}
 .artigo-capa{margin:0 0 36px}
 .artigo-capa img{display:block;width:100%;height:auto;border-radius:6px}

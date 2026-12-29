@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getCollection, render } from 'astro:content';
 import { zap, zapArtigo, u } from '../../data/site.js';
+import { equipe } from '../../data/equipe.js';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.rascunho);
@@ -18,6 +19,9 @@ const { Content, headings } = await render(post);
 const indice = headings.filter((h) => h.depth === 2);
 const d = post.data;
 const dataFmt = new Intl.DateTimeFormat('pt-BR', { dateStyle: 'long', timeZone: 'UTC' }).format(d.data);
+const dataCurta = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'UTC' }).format(d.data);
+// quem revisou, pelos dados da equipe (foto, OAB, resumo); o texto do artigo segue sem nome de advogado
+const revisor = d.revisadoPor ? equipe.find((p) => d.revisadoPor.startsWith(p.nome)) : null;
 const relacionados = todos
   .filter((p) => p.id !== post.id && p.data.categoria === d.categoria)
   .slice(0, 3);
@@ -65,10 +69,19 @@ const schema = [
         <span class="kicker">{d.categoria}</span>
         <h1>{d.titulo}</h1>
         <p class="lead">{d.resumo}</p>
-        <p class="artigo-meta">
-          Por Godoy Marquesini Advocacia · <time datetime={d.data.toISOString()}>{dataFmt}</time> · {d.leitura} min de leitura
-        </p>
-        {d.revisadoPor && <p class="artigo-meta artigo-revisao">Revisado por {d.revisadoPor}</p>}
+        <div class="artigo-autor">
+          {revisor?.avatar && <img src={revisor.avatar} alt="" width="56" height="56" decoding="async" />}
+          <div>
+            <p class="artigo-autor-nome">
+              {revisor
+                ? <>Revisado por <a href={u(`/equipe#${revisor.ancora}`)}>{revisor.nome}</a></>
+                : d.revisadoPor ? `Revisado por ${d.revisadoPor}` : 'Godoy Marquesini Advocacia'}
+            </p>
+            <p class="artigo-meta">
+              Publicado em <time datetime={d.data.toISOString()} title={dataFmt}>{dataCurta}</time> · {d.leitura} min de leitura
+            </p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -90,6 +103,20 @@ const schema = [
           )}
           <Content />
         </div>
+
+        {revisor && (
+          <aside class="revisor rv" aria-label="Quem revisou este artigo">
+            <img src={revisor.avatar} alt={revisor.nome} width="120" height="120" loading="lazy" decoding="async" />
+            <div>
+              <p class="revisor-rotulo">Revisado por</p>
+              <p class="revisor-nome">{revisor.nome}</p>
+              <p class="revisor-cargo">{revisor.papel} · {revisor.area}</p>
+              <p class="revisor-oab">{revisor.oabs ?? revisor.oab}</p>
+              {revisor.resumo?.map((t) => <p>{t}</p>)}
+              <a class="revisor-link" href={u(`/equipe#${revisor.ancora}`)}>Conheça a trajetória da {revisor.chamada} <span aria-hidden="true">→</span></a>
+            </div>
+          </aside>
+        )}
 
         <p class="artigo-aviso">
           Este texto tem caráter informativo e não substitui a orientação de um advogado. Cada caso tem particularidades que só uma análise individual consegue avaliar.
