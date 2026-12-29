@@ -20,6 +20,8 @@ Em muitos casos, sim. Quem limpa banheiro de uso público ou coletivo, com grand
 
 Mas não basta o trabalho parecer insalubre. Para o adicional ser devido, a atividade precisa estar na lista oficial do Ministério do Trabalho, a Norma Regulamentadora 15, e normalmente a exposição é confirmada por uma perícia técnica.
 
+![Profissional de limpeza com máscara, óculos de proteção e luvas](/artigos/insalubridade-limpeza-de-banheiro.jpg)
+
 ## Insalubridade na limpeza de banheiros: grau máximo
 
 A limpeza de banheiro não aparece com esse nome na lista oficial. O que aparece é o contato com lixo urbano, classificado como insalubridade em grau máximo. O Tribunal Superior do Trabalho firmou o entendimento de que a higienização de banheiros de uso público ou coletivo de grande circulação, e a coleta do lixo desses banheiros, se equiparam a esse caso.

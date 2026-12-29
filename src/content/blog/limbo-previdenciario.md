@@ -20,6 +20,8 @@ Durante o afastamento pelo INSS, o contrato de trabalho fica suspenso: a empresa
 
 O limbo acontece quando o médico do trabalho da empresa discorda do INSS e considera você inapto. A empresa não aceita a volta, o INSS não paga mais, e você fica no meio, sem renda.
 
+![Pessoas aguardando atendimento em um corredor com cadeiras](/artigos/limbo-previdenciario.jpg)
+
 ## Limbo previdenciário: quem paga?
 
 A resposta que a Justiça do Trabalho tem dado é: a empresa.

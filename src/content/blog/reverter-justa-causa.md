@@ -25,6 +25,8 @@ Ficam de fora o aviso prévio, o 13º proporcional, as férias proporcionais, o 
 
 Se a justa causa for revertida, a situação muda: a dispensa passa a ser tratada como sem justa causa, e todas essas verbas voltam a ser devidas.
 
+![Homem deixando o escritório com uma caixa de pertences](/artigos/reverter-justa-causa.jpg)
+
 ## Quem precisa provar a justa causa é a empresa
 
 Esse é o ponto mais importante para você. Não é você que precisa provar que não errou. É a empresa que precisa provar que você cometeu uma falta grave, com documentos, testemunhas ou outras provas.

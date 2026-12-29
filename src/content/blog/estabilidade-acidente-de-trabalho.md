@@ -25,6 +25,8 @@ Para a estabilidade valer, normalmente são necessárias duas coisas:
 
 Os 12 meses começam a contar no dia seguinte ao fim do benefício, quando você tem a alta previdenciária e deve se apresentar de volta à empresa.
 
+![Mão de trabalhador imobilizada com gesso](/artigos/estabilidade-acidente-de-trabalho.jpg)
+
 ## O que conta como acidente de trabalho
 
 Não é só a queda ou o corte na máquina. Para a lei, também são acidente de trabalho:

@@ -28,6 +28,8 @@ Algumas situações que costumam ser esquecidas:
 
 O ponto central é simples: se a empresa exige ou se beneficia do seu trabalho naquele tempo, ele conta.
 
+![Homem com as mãos no rosto, sozinho no escritório à noite](/artigos/hora-extra-nao-paga.jpg)
+
 ## Hora extra é obrigatória?
 
 Em regra, a hora extra depende de acordo e é limitada a duas por dia. A empresa não pode exigir que você trabalhe além disso de forma rotineira. Existem exceções para situações de força maior ou serviços inadiáveis, como uma máquina que quebrou e precisa voltar a funcionar, mas elas são pontuais, não uma forma de organizar a rotina.

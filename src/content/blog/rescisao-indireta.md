@@ -20,6 +20,8 @@ Existe, e tem nome: rescisão indireta. Quando a empresa comete uma falta grave,
 
 Na prática, você entra com um pedido na Justiça do Trabalho mostrando qual foi a falta da empresa. Se o juiz reconhece, o contrato termina como se você tivesse sido dispensado sem justa causa.
 
+![Funcionário abatido diante do computador enquanto o chefe o pressiona](/artigos/rescisao-indireta.jpg)
+
 ## Pedir demissão ou rescisão indireta: a diferença no que você recebe
 
 Quem pede demissão abre mão de boa parte do que receberia numa dispensa. Recebe o saldo de salário, o 13º proporcional e as férias com o terço, mas não saca o FGTS, não recebe a multa de 40% e não tem direito ao seguro-desemprego. E ainda precisa cumprir o aviso prévio ou ter o valor descontado.

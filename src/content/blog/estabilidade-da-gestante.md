@@ -19,6 +19,8 @@ Esse é o ponto que mais gera dúvida. A estabilidade da gestante é o que se ch
 
 Ou seja, se você descobriu a gravidez depois de ser demitida, mas a concepção aconteceu antes do fim do contrato, a proteção vale do mesmo jeito.
 
+![Mulher grávida em silhueta, diante de uma janela](/artigos/estabilidade-da-gestante.jpg)
+
 ## O que dá para pedir
 
 Quando a demissão acontece dentro do período de estabilidade, existem dois caminhos:

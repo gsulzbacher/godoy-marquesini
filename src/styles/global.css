@@ -374,6 +374,8 @@ footer{background:var(--navy-deep);color:rgba(255,255,255,.6);padding:60px 0 0;b
 .artigo{max-width:68ch;margin:0 auto;color:var(--ink)}
 .artigo-capa{margin:0 0 36px}
 .artigo-capa img{display:block;width:100%;height:auto;border-radius:6px}
+/* foto ilustrativa no meio do texto (markdown vira <p><img></p>): mesmo formato em todas */
+.artigo p img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin:12px 0 8px}
 .artigo h2{font-size:1.7rem;color:var(--navy);margin:44px 0 14px}
 .artigo h3{font-size:1.2rem;color:var(--navy);margin:32px 0 10px}
 .artigo p{margin-bottom:18px;color:var(--ink-soft)}

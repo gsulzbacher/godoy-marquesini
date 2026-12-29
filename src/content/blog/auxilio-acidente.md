@@ -24,6 +24,8 @@ Na prática, funciona assim:
 - Pode ser recebido junto com o salário. Você trabalha e recebe o benefício ao mesmo tempo.
 - Não exige carência, ou seja, um número mínimo de contribuições.
 
+![Pessoa apoiada em uma muleta](/artigos/auxilio-acidente.jpg)
+
 ## Auxílio-acidente: quem tem direito
 
 Têm direito os segurados que:
